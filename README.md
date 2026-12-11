@@ -82,10 +82,6 @@ Late hour rate = hourly rate + 10%
 
 This is an educational project. Do not enter real account numbers or personal information.
 
-## License
-
-This project is licensed under the MIT License.
-
 ## Author
 
-Your Name: [GitHub profile link]
+Your Name: https://github.com/Adnang005
